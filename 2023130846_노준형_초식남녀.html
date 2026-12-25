@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>초식남녀 최종본</title>
-<meta name="claude:search" content="내향적인 대학생을 위한 1:1 소개팅 앱 초식남녀예요. 이상형과 비중을 입력하면 AI로 만든 얼굴의 가상 프로필 200명 중에서 서로 가장 잘 맞는 한 사람을 찾아 줘요. 수락, 일주일 대화, 약속까지 이어지고, 화면 옆에서 매칭 순위가 계산되는 과정을 볼 수 있어요. 아이보리 바탕에 초록 공룡이 나오는 휴대폰 앱 화면이에요.">
+<meta name="claude:search" content="내향적인 대학생을 위한 1:1 소개팅 앱 초식남녀예요. 이상형과 비중을 입력하면 AI로 만든 얼굴의 가상 프로필 200명 중에서 서로 가장 잘 맞는 한 사람을 찾아 줘요. 수락, 일주일 대화, 사진 공개, 약속, 만남 이후까지 이어져요. 아이보리 바탕에 초록 공룡이 나오는 휴대폰 앱 화면이에요.">
 <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /*
@@ -12,7 +12,7 @@ VOICE: 따뜻하고 조심스러운 소개팅 앱
 IDEA: 실제 휴대폰 앱 — 크레파스 공룡이 안내하는 아이보리 화면
 PICTURE: 공룡 캐릭터, 사진 대신 "?" 카드, 실제 대화창
 COLOUR and TYPE: 아이보리 바탕, 초록 주색, 분홍 하트 강조 / Jua 제목 + Noto Sans KR 본문
-LAYOUT: 데스크톱은 휴대폰 프레임 + AI가 보는 화면, 휴대폰에서는 화면 전체
+LAYOUT: 데스크톱은 가운데 휴대폰 프레임, 휴대폰에서는 화면 전체
 */
 :root{--ivory:#FBF6EA;--paper:#F4EDDC;--card:#FFFDF7;--green:#6A9A43;--green-d:#3F6B2A;--green-l:#E3EFCF;
 --pink:#F2A0AE;--pink-l:#FCE4E8;--heart:#E9546B;--ink:#2F3A2A;--sub:#6F7767;--line:#E6DDC8;--shadow:0 6px 20px rgba(63,74,40,.10)}
@@ -221,18 +221,7 @@ p.lead{color:var(--sub);font-size:15px;line-height:1.6}
 .mustb i{flex:none;font-style:normal;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:#D8D2C2;color:#4c4a40}
 .mustb.on{background:var(--pink-l);color:#8A3646}.mustb.on i{background:#C9384F;color:#fff}
 .ff+.ff{margin-left:0}
-#side{display:none;width:430px;height:812px;overflow:auto;background:var(--card);border-radius:28px;padding:24px;box-shadow:var(--shadow);margin-left:32px;flex:none}
-.ai-panel h3{font-family:Jua;font-weight:400;font-size:25px}.ai-panel h4{font-size:15px;margin:22px 0 8px}
-.fgrid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;margin:18px 0}.fgrid .pic{border-radius:8px}
-.fr{display:grid;grid-template-columns:136px 1fr 48px;gap:8px;align-items:center;font-size:13px;margin-top:6px}.fr b{text-align:right}
-.fr .sb{height:10px;border-radius:6px;background:var(--line);overflow:hidden}.fr .sb i{display:block;height:100%;background:var(--green);transition:width .4s}
-.tr{display:grid;grid-template-columns:52px 1fr 62px 58px;gap:8px;align-items:center;font-size:12.5px;margin-top:6px}.tr span:first-child{text-align:right}.tr em{font-style:normal;font-weight:700;color:var(--sub)}
-.tb{position:relative;height:10px;border-radius:6px;background:var(--line)}.tb i{position:absolute;top:0;bottom:0;background:var(--heart);border-radius:6px}.tb::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:2px;background:var(--sub)}
-.chips.sm{gap:6px;margin-bottom:8px}.chips.sm .chip{padding:7px 10px;font-size:12.5px}
-.rk{display:grid;grid-template-columns:20px 50px 1fr 40px;gap:10px;align-items:center;padding:8px;border-radius:14px}.rk+.rk{margin-top:2px}.rk.now{background:var(--pink-l)}
-.rk .n{font-family:Jua;font-weight:400;font-size:19px;color:var(--green-d)}.rk .sc{font-family:Jua;font-weight:400;font-size:25px;color:#C9384F;text-align:right}.fc{width:50px;height:50px;border-radius:14px;overflow:hidden}.ri b{font-size:14.5px}.ri small{display:block;font-size:12px;color:var(--sub);line-height:1.45}
 .dots i{flex:none}
-.qm{display:grid;place-items:center;width:100%;height:100%;background:#F5ECF8;color:#B88ACB;font-family:Jua;font-size:26px}
 .myph{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:center}.myph .pf>img.dino{margin:0;width:70%}.myph .btn.line{padding:12px}.myph .btn.ghost{padding:6px}
 .tcard{position:relative;margin:18px 0 14px;min-height:250px;border-radius:24px;background:var(--card);border:2px solid var(--pink);box-shadow:var(--shadow);padding:26px 24px 44px;display:flex;flex-direction:column;justify-content:center;gap:14px;text-align:center}
 .tcard small{color:#8A3646;font-size:13px;font-weight:700}.tcard b{font-family:Jua;font-weight:400;font-size:23px;line-height:1.45;word-break:keep-all;text-wrap:balance}.tcard em{position:absolute;left:0;right:0;bottom:16px;font-style:normal;font-size:13px;color:var(--sub)}
@@ -255,12 +244,10 @@ p.lead{color:var(--sub);font-size:15px;line-height:1.6}
 select.input{appearance:none;-webkit-appearance:none;padding-right:36px;background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236F7767' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center/12px}select.input:disabled{opacity:.5}select:focus-visible{outline:3px solid #9BC77A;outline-offset:2px}
 h2.title,p,.note,.card,.hint,.ocard small{word-break:keep-all;text-wrap:pretty}
 .score{gap:8px;padding:12px 10px}.score .sc{width:52px}.srow{grid-template-columns:92px 1fr 62px;font-size:11.5px}.srow span{white-space:nowrap}
-@media (min-width:900px){#side{display:block}.narrow{display:none!important}}
-@media (min-width:900px) and (max-height:860px){#side{height:calc(100vh - 40px)}}
 </style>
 </head>
 <body>
-<div class="phone"><div class="screen"><div id="app"></div></div></div><aside id="side" class="ai-panel" aria-label="매칭 원리 보기"></aside>
+<div class="phone"><div class="screen"><div id="app"></div></div></div>
 <script type="application/json" id="dummy">
 [
 {"id":"d001","nick":"말랑한 도토리","gender":"여성","target":"남성","school":"kangwon.ac.kr","area":"강원 원주시","height":"155–160","mbti":["I","N","F","J"],"myVibe":["🫧 두부상"],"face":[-0.3,-0.2,0.9,-1,0.2,-0.1],"myLikes":["잘 들어주는","차분한","부지런한","취향이 확실한","어른스러운","따뜻한"],"interests":["🎮 게임","☕ 카페 탐방","⚽ 축구","🎵 콘서트","📚 책","🏃 러닝","🎬 영화"],"contact":["🌙 자기 전엔 꼭 연락"],"meetStyle":["🎳 같이 활동하기","🚶 걸으며 산책"],"life":{"drink":"적당히 마심","army":"해당 없음","smoke":"비흡연자","tattoo":"문신 없음"},"intro":"게임, 카페 탐방 같이 즐길 분을 찾고 있어요","weights":{"look":2,"height":0,"place":3,"keyword":4},"ideal":{"vibe":[],"height":["180–185","170–175"],"likes":["꼼꼼한","순수한","대화가 잘 통하는"],"mbti":[],"life":{"drink":[],"army":[],"smoke":[],"tattoo":[]},"interests":["⚽ 축구","☕ 카페 탐방","📚 책"],"contact":[],"meet":[],"distance":"🚇 1시간 안쪽"}},
@@ -653,7 +640,7 @@ function reasonsFor(a,b){const i=idealOf(a),r=[],pt=fitParts(a,b);
 const EDIT_VIEWS=["verify","basic","profile","ideal","weights"];
 
 let REG=[];
-function render(){REG=[];V[ST.view]();save();if(!ST.busy||ST.view!=="matching")drawAI();}
+function render(){REG=[];V[ST.view]();save();}
 function view(h){app.innerHTML=`<div class="view">${h}</div>`;}
 function top(back,step,pct){return `<div class="top">${back?`<button class="back" aria-label="뒤로" data-go="${back}">‹</button>`:""}<span class="step">${step}</span><div class="prog"><i style="width:${pct}%"></i></div></div>`;}
 app.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b){ST.view=b.dataset.go;render();}});
@@ -836,10 +823,10 @@ V.home=()=>{const p=prof(),r=search(p);const nt=S.note;
     <h2 class="title" style="text-align:center">${esc(p.nick)}님,<br>오늘의 한 사람을 만나 볼까요?</h2>
     ${nt?`<div class="note p" style="margin-top:8px"><span>🌱</span><div>${esc(nt)}</div></div>`:""}
     <div class="stat"><div><b>${r.left}</b><span>내 조건에 맞는 남은 후보</span></div><div><b>${S.seen.length}</b><span>지금까지 소개받은 분</span></div></div>
-    <div class="sec"><button class="btn line" id="idealBtn">이상형 바꾸기</button><button class="btn line" id="wBtn" style="margin-top:8px">매칭 비중 바꾸기</button><button class="btn line narrow" id="aiBtn" style="margin-top:8px">매칭 원리 보기</button></div>
+    <div class="sec"><button class="btn line" id="idealBtn">이상형 바꾸기</button><button class="btn line" id="wBtn" style="margin-top:8px">매칭 비중 바꾸기</button></div>
   </div>
   <div class="foot"><button class="btn pink" id="findBtn">♥ AI에게 소개 받기</button><button class="btn ghost" id="resetBtn">처음부터 다시 하기</button></div>`);
-  $("#editBtn").onclick=()=>editProfile("basic");$("#idealBtn").onclick=()=>editProfile("ideal");$("#wBtn").onclick=()=>editProfile("weights");$("#aiBtn").onclick=openAI;
+  $("#editBtn").onclick=()=>editProfile("basic");$("#idealBtn").onclick=()=>editProfile("ideal");$("#wBtn").onclick=()=>editProfile("weights");
   $("#findBtn").onclick=findMatch;$("#resetBtn").onclick=e=>{const b=e.currentTarget;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="한 번 더 누르면 모두 지워져요";return;}
     S={profile:null,match:null,seen:[],blocked:[],past:0,draft:null,view:"welcome"};ST.d=null;ST.view="welcome";render();};};
 
@@ -878,7 +865,7 @@ V.pending=()=>{const m=S.match,o=cur(),p=prof();
     setTimeout(()=>{if(S.match!==m||m.status!=="pending")return;
       if(m.t>=.45){m.status="chatting";ST.view="chat";render();toast("두 분 모두 수락했어요");opener();}
       else closeMatch("이번 소개는 연결되지 않았어요. 서로 수락해야만 대화가 열려요. 다음 분을 소개받아 보세요.");},2200);return;}
-  view(`<div class="top"><span style="font-family:Jua;font-size:22px;color:var(--green-d);padding-left:8px">오늘의 한 사람</span><button class="menu narrow" id="aiBtn">매칭 원리</button></div>
+  view(`<div class="top"><span style="font-family:Jua;font-size:22px;color:var(--green-d);padding-left:8px">오늘의 한 사람</span></div>
   <div class="body" style="padding-top:4px"><div class="intro">
     <div class="hero"><span class="tag">🔒 사진 비공개</span><div class="q">?</div></div>
     <div class="inner"><div class="nick">${esc(o.nick)}</div>
@@ -890,7 +877,7 @@ V.pending=()=>{const m=S.match,o=cur(),p=prof();
     </div></div>
     <p class="hint" style="text-align:center;margin-top:12px">가상 프로필이에요. 내 선택은 상대에게 알려지지 않아요</p></div>
   <div class="foot"><button class="btn pink" id="accBtn">♥ 연결할게요</button><button class="btn ghost" id="passBtn">이번엔 넘기고 다음 분 볼게요</button></div>`);
-  $("#aiBtn").onclick=openAI;$("#accBtn").onclick=()=>{m.wait=true;render();};$("#passBtn").onclick=()=>{S.match=null;findMatch();};};
+  $("#accBtn").onclick=()=>{m.wait=true;render();};$("#passBtn").onclick=()=>{S.match=null;findMatch();};};
 
 /* ---------- 대화 (더미 상대의 자동 응답) ----------
    1) 상대마다 고정된 취향(생활 정보)을 만들고  2) 메시지에서 주제를 찾아 그 취향으로 답하고
@@ -1150,28 +1137,9 @@ V.meeting=()=>{const m=S.match,o=cur(),pl=m.plan;
   $("#toChat").onclick=()=>{ST.view="chat";render();};$("#moreBtn").onclick=openSafety;bindPhotos(m);
   $("#propose").onclick=()=>{const {place,when,outfit}=ST.plan;if(![place,when,outfit].every(x=>x.trim()))return toast("장소, 시간, 옷차림을 모두 적어 주세요");m.plan={place:place.trim(),when:when.trim(),outfit:outfit.trim()};render();};};
 
-/* ---------- 매칭 원리: 필터 → 학습한 취향 → 순위 ---------- */
-/* 소개받은 사람의 얼굴은 서로 사진을 공개하기 전까지 여기서도 가린다 */
-const masked=c=>S.seen.includes(c.id)&&!(S.match&&S.match.id===c.id&&shown(S.match));
-function aiHTML(){const p=EDIT_VIEWS.includes(ST.view)?ST.d:prof();
-  const head=`<h3>매칭 원리 보기</h3><p class="hint">사용자에게는 보이지 않는 계산 과정이에요. 얼굴은 만나기로 한 뒤에만 공개되고, 순위는 끝까지 비공개예요.</p>`;
-  if(!p||!p.gender||!p.target)return head+`<div class="fgrid">${DUMMY.filter((_,i)=>i%2===0).map(faceOf).join("")}</div><p class="lead">가상 대학생 ${DUMMY.length}명이 기다리고 있어요. 성별과 소개받고 싶은 상대를 고르면 여기에서 실시간으로 순위가 계산돼요.</p>`;
-  const w=ST.alt!=null?PRESETS[ST.alt][1]:null,r=search(p,{all:true,weights:w}),t=taste(p);
-  const fr=(l,n)=>`<div class="fr"><span>${l}</span><div class="sb"><i style="width:${n/DUMMY.length*100}%"></i></div><b>${n}명</b></div>`;
-  const m=mustOn(p).filter(k=>k==="height"?!isAny(p.ideal.height):k==="place"?limitKm(p.ideal)!==Infinity:LIFE.some(([x])=>!isAny(p.ideal.life[x]))).map(k=>MUST[k][0]);
-  return head+`<h4>1. 후보 좁히기</h4>${fr("전체 가상 프로필",DUMMY.length)}${fr("서로 소개 가능한 상대",r.gender)}${fr(m.length?"필수 조건 통과":"필수 조건 없음",r.must)}${m.length?`<p class="hint">필수: ${m.join(", ")}</p>`:""}
-  <h4>2. 학습한 얼굴 취향</h4>${t?FEAT.map((f,j)=>{const v=Math.tanh(t.w[j]),x=Math.abs(v)*50;return `<div class="tr"><span>${f[1]}</span><div class="tb" role="img" aria-label="${f[0]} ${v<0?f[1]:f[2]} 쪽 선호"><i style="${v<0?"right":"left"}:50%;width:${x}%"></i></div><span>${f[2]}</span><em>${f[0]}</em></div>`;}).join(""):`<p class="hint">이상형 단계에서 끌리는 얼굴을 고르면 로지스틱 회귀로 취향을 학습해요.</p>`}
-  <h4>3. 서로의 점수로 정한 순위</h4><div class="chips sm"><button class="chip ${w?"":"on"}" data-alt="">내 비중</button>${PRESETS.map(([n],i)=>`<button class="chip ${ST.alt===i?"on":""}" data-alt="${i}">${n}</button>`).join("")}</div>
-  ${r.rows.slice(0,6).map((x,i)=>`<div class="rk ${S.match&&S.match.id===x.c.id?"now":""}"><b class="n">${i+1}</b><div class="fc">${masked(x.c)?`<span class="qm" role="img" aria-label="비공개 얼굴">?</span>`:faceOf(x.c)}</div><div class="ri"><b>${esc(x.c.nick)}</b><small>${x.c.height}cm · ${aName(x.c.area)} · ${x.c.mbti.join("")}</small><small>내가 상대를 ${Math.round(x.a*100)} · 상대가 나를 ${Math.round(x.t*100)}${S.seen.includes(x.c.id)?" · 소개함":""}</small></div><b class="sc">${x.score}</b></div>`).join("")||`<p class="lead">조건을 모두 만족하는 분이 없어요. ‘꼭 맞아야 해요’를 하나 풀어 보세요.</p>`}
-  <p class="hint">최종 점수 = √(내가 상대를 × 상대가 나를). 한쪽만 좋아하면 낮아져요. 얼굴은 모두 AI로 만든 가상 인물이에요.</p>`;}
-function drawAI(){document.querySelectorAll(".ai-panel").forEach(e=>e.innerHTML=aiHTML());}
-document.addEventListener("click",e=>{const b=e.target.closest("[data-alt]");if(b){ST.alt=b.dataset.alt===""?null:+b.dataset.alt;drawAI();}});
-function openAI(){const d=document.createElement("div");d.className="subpage";d.innerHTML=`<div class="subhead"><button class="back" aria-label="뒤로">‹</button></div><div class="ai-panel" style="flex:1;overflow:auto;padding:0 22px 24px"></div>`;
-  d.querySelector(".back").onclick=()=>{d.remove();ST.alt=null;drawAI();};app.appendChild(d);drawAI();}
-
 /* ---------- 시작 ---------- */
-let syncT=0;const sync=()=>{clearTimeout(syncT);syncT=setTimeout(()=>{save();if(!ST.busy)drawAI();},30);};
-app.addEventListener("click",e=>{if(!e.target.closest("[data-alt]"))sync();});app.addEventListener("input",sync);
+let syncT=0;const sync=()=>{clearTimeout(syncT);syncT=setTimeout(()=>{save();},30);};
+app.addEventListener("click",sync);app.addEventListener("input",sync);
 if(EDIT_VIEWS.includes(S.view)&&ST.d)ST.view=S.view;
 else if(S.match&&BYID[S.match.id])ST.view=S.match.status==="chatting"?"chat":S.match.status==="meeting"?"meeting":"pending";
 else ST.view=S.profile?"home":"welcome";
